@@ -1,0 +1,7 @@
+outputs/
+.spd_deps/
+_spd_colab_run.py
+SPD_KetQua_LanChay.zip
+__pycache__/
+.ipynb_checkpoints/
+.venv/
